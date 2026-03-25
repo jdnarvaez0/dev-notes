@@ -1,0 +1,798 @@
+{
+  "id": "5f1a2b3c4d5e6f7a8b9c0d1e",
+  "name": "Roadmap TypeScript",
+  "desc": "Plan de estudio generado desde GUIA_DE_ESTUDIO.md",
+  "closed": false,
+  "idOrganization": "61792c2638b68377cc610282",
+  "prefs": {
+    "permissionLevel": "private",
+    "background": "blue",
+    "canBePublic": false,
+    "canBeEnterprise": false,
+    "canBeOrg": true,
+    "canBePrivate": true,
+    "canInvite": true
+  },
+  "labels": [
+    {
+      "id": "5f1a2b3c1111111111111111",
+      "name": "Básico",
+      "color": "blue",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e"
+    },
+    {
+      "id": "5f1a2b3c2222222222222222",
+      "name": "Intermedio",
+      "color": "yellow",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e"
+    },
+    {
+      "id": "5f1a2b3c3333333333333333",
+      "name": "Avanzado",
+      "color": "red",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e"
+    }
+  ],
+  "lists": [
+    {
+      "id": "5f1a2b3c0000000000000001",
+      "name": "Por Aprender",
+      "closed": false,
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "pos": 16384
+    },
+    {
+      "id": "5f1a2b3c0000000000000002",
+      "name": "Completado",
+      "closed": false,
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "pos": 32768
+    }
+  ],
+  "cards": [
+    {
+      "id": "5f1a2b3cca00000000000000",
+      "name": "01-Introduccion-Configuracion",
+      "desc": "Objetivo: Entender qué es TS, diferencias con JS y cómo configurarlo.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c1111111111111111"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000000"
+      ],
+      "pos": 16384,
+      "badges": {
+        "description": true,
+        "checkItems": 3,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000001",
+      "name": "02-Tipos-Primitivos",
+      "desc": "Objetivo: Aprender los tipos básicos de datos.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c1111111111111111"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000001"
+      ],
+      "pos": 32768,
+      "badges": {
+        "description": true,
+        "checkItems": 9,
+        "checkItemsChecked": 5
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000002",
+      "name": "03-Tipos-Objeto",
+      "desc": "Objetivo: Estructurar datos más complejos.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c1111111111111111"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000002"
+      ],
+      "pos": 49152,
+      "badges": {
+        "description": true,
+        "checkItems": 6,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000003",
+      "name": "04-Aserciones",
+      "desc": "Objetivo: Decirle al compilador \"confía en mí, sé qué tipo es este\".",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000003"
+      ],
+      "pos": 65536,
+      "badges": {
+        "description": true,
+        "checkItems": 4,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000004",
+      "name": "05-Combinando-Tipos",
+      "desc": "Objetivo: Crear tipos flexibles.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000004"
+      ],
+      "pos": 81920,
+      "badges": {
+        "description": true,
+        "checkItems": 4,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000005",
+      "name": "06-Type-Guards-Narrowing",
+      "desc": "Objetivo: Refinar tipos dentro de bloques de código condicionales.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000005"
+      ],
+      "pos": 98304,
+      "badges": {
+        "description": true,
+        "checkItems": 5,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000006",
+      "name": "07-Funciones",
+      "desc": "Objetivo: Tipar argumentos y retornos de funciones.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000006"
+      ],
+      "pos": 114688,
+      "badges": {
+        "description": true,
+        "checkItems": 2,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000007",
+      "name": "08-Interfaces",
+      "desc": "Objetivo: Definir contratos de código.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000007"
+      ],
+      "pos": 131072,
+      "badges": {
+        "description": true,
+        "checkItems": 3,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000008",
+      "name": "09-Clases",
+      "desc": "Objetivo: Programación Orientada a Objetos en TS.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000008"
+      ],
+      "pos": 147456,
+      "badges": {
+        "description": true,
+        "checkItems": 6,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca00000000000009",
+      "name": "10-Genericos",
+      "desc": "Objetivo: Crear componentes reutilizables que funcionan con varios tipos.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl00000000000009"
+      ],
+      "pos": 163840,
+      "badges": {
+        "description": true,
+        "checkItems": 2,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca0000000000000a",
+      "name": "11-Utility-Types",
+      "desc": "Objetivo: Usar herramientas integradas para transformar tipos.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c2222222222222222"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl0000000000000a"
+      ],
+      "pos": 180224,
+      "badges": {
+        "description": true,
+        "checkItems": 8,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca0000000000000b",
+      "name": "12-Tipos-Avanzados",
+      "desc": "Objetivo: Conceptos profundos para tipos dinámicos.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c3333333333333333"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl0000000000000b"
+      ],
+      "pos": 196608,
+      "badges": {
+        "description": true,
+        "checkItems": 3,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    },
+    {
+      "id": "5f1a2b3cca0000000000000c",
+      "name": "13-Modulos",
+      "desc": "Objetivo: Organizar el código.",
+      "closed": false,
+      "idList": "5f1a2b3c0000000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "idLabels": [
+        "5f1a2b3c3333333333333333"
+      ],
+      "idChecklists": [
+        "5f1a2b3ccl0000000000000c"
+      ],
+      "pos": 212992,
+      "badges": {
+        "description": true,
+        "checkItems": 3,
+        "checkItemsChecked": 0
+      },
+      "checkItemStates": []
+    }
+  ],
+  "checklists": [
+    {
+      "id": "5f1a2b3ccl00000000000000",
+      "idCard": "5f1a2b3cca00000000000000",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000000",
+          "name": "tsconfigjson",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000001",
+          "name": "Compiler Options",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci00000000000002",
+          "name": "TS vs JS",
+          "state": "incomplete",
+          "pos": 3072
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000001",
+      "idCard": "5f1a2b3cca00000000000001",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000064",
+          "name": "boolean",
+          "state": "complete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000065",
+          "name": "number",
+          "state": "complete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci00000000000066",
+          "name": "string",
+          "state": "complete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci00000000000067",
+          "name": "void",
+          "state": "incomplete",
+          "pos": 4096
+        },
+        {
+          "id": "5f1a2b3cci00000000000068",
+          "name": "undefined",
+          "state": "complete",
+          "pos": 5120
+        },
+        {
+          "id": "5f1a2b3cci00000000000069",
+          "name": "null",
+          "state": "complete",
+          "pos": 6144
+        },
+        {
+          "id": "5f1a2b3cci0000000000006a",
+          "name": "any",
+          "state": "incomplete",
+          "pos": 7168
+        },
+        {
+          "id": "5f1a2b3cci0000000000006b",
+          "name": "unknown",
+          "state": "incomplete",
+          "pos": 8192
+        },
+        {
+          "id": "5f1a2b3cci0000000000006c",
+          "name": "never",
+          "state": "incomplete",
+          "pos": 9216
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000002",
+      "idCard": "5f1a2b3cca00000000000002",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci000000000000c8",
+          "name": "Interface",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci000000000000c9",
+          "name": "Class",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci000000000000ca",
+          "name": "Enum",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci000000000000cb",
+          "name": "Array",
+          "state": "incomplete",
+          "pos": 4096
+        },
+        {
+          "id": "5f1a2b3cci000000000000cc",
+          "name": "Tuple",
+          "state": "incomplete",
+          "pos": 5120
+        },
+        {
+          "id": "5f1a2b3cci000000000000cd",
+          "name": "Object",
+          "state": "incomplete",
+          "pos": 6144
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000003",
+      "idCard": "5f1a2b3cca00000000000003",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci0000000000012c",
+          "name": "as const",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci0000000000012d",
+          "name": "as type",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci0000000000012e",
+          "name": "non-null assertion (!)",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci0000000000012f",
+          "name": "satisfies",
+          "state": "incomplete",
+          "pos": 4096
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000004",
+      "idCard": "5f1a2b3cca00000000000004",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000190",
+          "name": "Union Types (|)",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000191",
+          "name": "Intersection Types (&)",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci00000000000192",
+          "name": "Type Aliases",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci00000000000193",
+          "name": "keyof",
+          "state": "incomplete",
+          "pos": 4096
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000005",
+      "idCard": "5f1a2b3cca00000000000005",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci000000000001f4",
+          "name": "instanceof",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci000000000001f5",
+          "name": "typeof",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci000000000001f6",
+          "name": "Equality",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci000000000001f7",
+          "name": "Truthiness",
+          "state": "incomplete",
+          "pos": 4096
+        },
+        {
+          "id": "5f1a2b3cci000000000001f8",
+          "name": "Type Predicates",
+          "state": "incomplete",
+          "pos": 5120
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000006",
+      "idCard": "5f1a2b3cca00000000000006",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000258",
+          "name": "Typing Functions",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000259",
+          "name": "Function Overloading",
+          "state": "incomplete",
+          "pos": 2048
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000007",
+      "idCard": "5f1a2b3cca00000000000007",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci000000000002bc",
+          "name": "Types vs Interfaces",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci000000000002bd",
+          "name": "Extending Interfaces",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci000000000002be",
+          "name": "Declaration Merging",
+          "state": "incomplete",
+          "pos": 3072
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000008",
+      "idCard": "5f1a2b3cca00000000000008",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000320",
+          "name": "Constructor",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000321",
+          "name": "Modificadores (public",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci00000000000322",
+          "name": "private",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci00000000000323",
+          "name": "protected)",
+          "state": "incomplete",
+          "pos": 4096
+        },
+        {
+          "id": "5f1a2b3cci00000000000324",
+          "name": "Abstract Classes",
+          "state": "incomplete",
+          "pos": 5120
+        },
+        {
+          "id": "5f1a2b3cci00000000000325",
+          "name": "Herencia",
+          "state": "incomplete",
+          "pos": 6144
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl00000000000009",
+      "idCard": "5f1a2b3cca00000000000009",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci00000000000384",
+          "name": "Generic Types",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci00000000000385",
+          "name": "Generic Constraints",
+          "state": "incomplete",
+          "pos": 2048
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl0000000000000a",
+      "idCard": "5f1a2b3cca0000000000000a",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci000000000003e8",
+          "name": "Partial",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci000000000003e9",
+          "name": "Pick",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci000000000003ea",
+          "name": "Omit",
+          "state": "incomplete",
+          "pos": 3072
+        },
+        {
+          "id": "5f1a2b3cci000000000003eb",
+          "name": "Readonly",
+          "state": "incomplete",
+          "pos": 4096
+        },
+        {
+          "id": "5f1a2b3cci000000000003ec",
+          "name": "Record",
+          "state": "incomplete",
+          "pos": 5120
+        },
+        {
+          "id": "5f1a2b3cci000000000003ed",
+          "name": "Exclude",
+          "state": "incomplete",
+          "pos": 6144
+        },
+        {
+          "id": "5f1a2b3cci000000000003ee",
+          "name": "ReturnType",
+          "state": "incomplete",
+          "pos": 7168
+        },
+        {
+          "id": "5f1a2b3cci000000000003ef",
+          "name": "etc",
+          "state": "incomplete",
+          "pos": 8192
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl0000000000000b",
+      "idCard": "5f1a2b3cca0000000000000b",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci0000000000044c",
+          "name": "Mapped Types",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci0000000000044d",
+          "name": "Conditional Types",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci0000000000044e",
+          "name": "Template Literal Types",
+          "state": "incomplete",
+          "pos": 3072
+        }
+      ]
+    },
+    {
+      "id": "5f1a2b3ccl0000000000000c",
+      "idCard": "5f1a2b3cca0000000000000c",
+      "idBoard": "5f1a2b3c4d5e6f7a8b9c0d1e",
+      "name": "Temas del Módulo",
+      "pos": 16384,
+      "checkItems": [
+        {
+          "id": "5f1a2b3cci000000000004b0",
+          "name": "Namespaces",
+          "state": "incomplete",
+          "pos": 1024
+        },
+        {
+          "id": "5f1a2b3cci000000000004b1",
+          "name": "Import/Export",
+          "state": "incomplete",
+          "pos": 2048
+        },
+        {
+          "id": "5f1a2b3cci000000000004b2",
+          "name": "Ambient Modules (dts)",
+          "state": "incomplete",
+          "pos": 3072
+        }
+      ]
+    }
+  ],
+  "members": [],
+  "memberships": [],
+  "actions": [],
+  "pluginData": []
+}
